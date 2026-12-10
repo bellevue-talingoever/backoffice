@@ -29,6 +29,7 @@ jobs:
       - run: npm ci
       # Een statische site heeft geen server, dus het formulier-endpoint gaat niet mee.
       - run: rm -rf app/api
+      - run: node scripts/resize-images.mjs
       - run: npm run build
         env:
           STATIC_EXPORT: "true"
