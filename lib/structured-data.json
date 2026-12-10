@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "SportsActivityLocation",
+    "LocalBusiness"
+  ],
+  "name": "PadelXtreme",
+  "description": "PadelXtreme in Heerhugowaard: acht indoor dubbelbanen, 90 minuten speeltijd, tot wel 10 meter lobhoogte en padellessen voor elk niveau. Huur een baan of word lid.",
+  "url": "https://www.padelxtreme.nl",
+  "image": "https://www.padelxtreme.nl/opengraph-image",
+  "sport": "Padel",
+  "telephone": "+31639738369",
+  "email": "info@padelxtreme.nl",
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=Van+Veenweg+100+1701HH+Heerhugowaard",
+  "areaServed": {
+    "@type": "City",
+    "name": "Heerhugowaard"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Van Veenweg 100",
+    "postalCode": "1701 HH",
+    "addressLocality": "Heerhugowaard",
+    "addressCountry": "NL"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Monday",
+      "opens": "09:00",
+      "closes": "22:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Tuesday",
+      "opens": "09:00",
+      "closes": "22:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Wednesday",
+      "opens": "09:00",
+      "closes": "22:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Thursday",
+      "opens": "09:00",
+      "closes": "22:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Friday",
+      "opens": "09:00",
+      "closes": "21:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "09:00",
+      "closes": "19:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday",
+      "opens": "09:00",
+      "closes": "19:30"
+    }
+  ],
+  "amenityFeature": [
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Indoor padelbanen",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Lounge & horeca",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Boardroom",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Buitenterras",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Gratis parkeren",
+      "value": true
+    }
+  ]
+}
