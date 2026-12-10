@@ -3,6 +3,7 @@ import Image from "next/image";
 import { ArrowRight, ArrowUpRight, ChevronRight, GraduationCap, LifeBuoy, ShoppingBag, ShowerHead, Ticket } from "lucide-react";
 import { Reveal, Spotlight } from "@/components/motion";
 import type { Metadata } from "next";
+import { withBase } from "@/lib/base-path";
 
 export const metadata: Metadata = {
   title: "Spelen",
@@ -66,7 +67,7 @@ export default function SpelenPage() {
                 as="div"
               >
                 <a
-                  href="/baan-huren"
+                  href={withBase("/baan-huren")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="absolute inset-0 z-20"

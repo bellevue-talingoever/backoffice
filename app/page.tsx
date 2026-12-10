@@ -4,6 +4,7 @@ import { ArrowDown, ArrowRight, ArrowUpRight, ArrowUpToLine, CalendarDays, Exter
 import { Parallax, Reveal, Spotlight, Stagger } from "@/components/motion";
 import { Countdown } from "@/components/countdown";
 import type { Metadata } from "next";
+import { withBase } from "@/lib/base-path";
 
 export const metadata: Metadata = {
   description: "PadelXtreme in Heerhugowaard: acht indoor dubbelbanen, 90 minuten speeltijd, tot wel 10 meter lobhoogte en padellessen voor elk niveau. Huur een baan of word lid.",
@@ -68,7 +69,7 @@ export default function HomePage() {
             </Reveal>
             <Reveal on="load" delay={0.4} className="flex flex-wrap gap-3">
               <a
-                href="/baan-huren"
+                href={withBase("/baan-huren")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-[var(--radius-pill)] font-black uppercase tracking-[0.1em] transition-[transform,translate,scale,box-shadow,background-color,border-color,color] duration-[var(--duration-fast)] ease-[var(--ease-out-soft)] active:translate-y-px disabled:pointer-events-none disabled:opacity-50 accent-gradient text-on-accent shadow-[0_0_25px_rgba(255,69,0,0.35)] hover:shadow-[0_0_35px_rgba(255,69,0,0.5)] h-14 px-8 text-sm"
@@ -225,7 +226,7 @@ export default function HomePage() {
                   as="div"
                 >
                   <a
-                    href="/baan-huren"
+                    href={withBase("/baan-huren")}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="absolute inset-0 z-20"
@@ -476,7 +477,7 @@ export default function HomePage() {
               </div>
               <div className="flex flex-wrap gap-3">
                 <a
-                  href="/baan-huren"
+                  href={withBase("/baan-huren")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 rounded-[var(--radius-pill)] font-black uppercase tracking-[0.1em] transition-[transform,translate,scale,box-shadow,background-color,border-color,color] duration-[var(--duration-fast)] ease-[var(--ease-out-soft)] active:translate-y-px disabled:pointer-events-none disabled:opacity-50 accent-gradient text-on-accent shadow-[0_0_25px_rgba(255,69,0,0.35)] hover:shadow-[0_0_35px_rgba(255,69,0,0.5)] h-14 px-8 text-sm"

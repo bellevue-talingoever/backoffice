@@ -4,6 +4,7 @@ import { ArrowRight, Briefcase, ChevronRight, Star, Trophy, Users, Zap } from "l
 import { Parallax, Reveal, Spotlight } from "@/components/motion";
 import { ContactForm } from "@/components/contact-form";
 import type { Metadata } from "next";
+import { withBase } from "@/lib/base-path";
 
 export const metadata: Metadata = {
   title: "Zakelijk",
@@ -134,7 +135,7 @@ export default function PartnersPage() {
                     Vergaderen en sporten in één sessie. Boek de boardroom samen met een baan en sluit af met een borrel in de lounge.
                   </span>
                   <a
-                    href="/contact?onderwerp=partner"
+                    href={withBase("/contact?onderwerp=partner")}
                     className="mt-7 inline-flex items-center gap-1.5 text-[11px] font-black tracking-[0.16em] text-accent uppercase transition-colors hover:text-accent-2"
                   >
                     Beschikbaarheid opvragen →

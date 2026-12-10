@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Send } from "lucide-react";
 import { Button } from "@/components/button";
 import { cn } from "@/lib/cn";
+import { withBase } from "@/lib/base-path";
 
 const inputClass =
   "w-full rounded-[var(--radius-input)] border border-line-strong bg-black px-4 py-4 text-base text-foreground placeholder:text-muted-2 transition-colors focus:border-accent";
@@ -149,7 +150,7 @@ export function ContactForm({ type = "contact", className, title }: { type?: "co
       </Button>
       <p className="text-xs text-muted-2">
         We gebruiken je gegevens alleen om te reageren op je bericht. Zie ons{" "}
-        <a href="/privacy" className="underline underline-offset-4 hover:text-accent">
+        <a href={withBase("/privacy")} className="underline underline-offset-4 hover:text-accent">
           privacybeleid
         </a>
         .

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
+import { withBase } from "@/lib/base-path";
 
 export function Footer() {
   return (
@@ -39,7 +40,7 @@ export function Footer() {
             <ul className="mt-6 flex flex-col gap-4">
               <li>
                 <a
-                  href="/baan-huren"
+                  href={withBase("/baan-huren")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-sm text-muted transition-colors hover:text-accent"
