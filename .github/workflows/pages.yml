@@ -1,8 +1,8 @@
 name: Site publiceren op GitHub Pages
 
+# Publiceren gaat alleen handmatig: GitHub → Actions → "Site publiceren op GitHub Pages" → Run workflow.
+# Automatisch bij elke wijziging? Voeg dan weer toe:  push: { branches: [main] }
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
